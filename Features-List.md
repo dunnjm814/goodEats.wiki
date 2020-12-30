@@ -25,7 +25,11 @@
    * Cookbooks can be viewed by other users
    * Users can create cookbooks of recipes found on the site
    * Recipes can be removed from the users cookbooks
-### 7. Production README
+### 7. Bonus - Search Recipes 
+   * Users can search for recipes based on keywords
+### 8. Bonus - Tags
+   * Users can organize the recipes in their cookbooks based on tags
+### 9. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
    * Technologies used
@@ -34,7 +38,3 @@
    * Discussion of two features that show off the team's technical abilities
    * Discussion of both challenges faced and the way the team solved them
    * Code snippets to highlight the best code
-### 8. Bonus - Search Recipes 
-   * Users can search for recipes based on keywords
-### 9. Bonus - Tags
-   * Users can organize the recipes in their cookbooks based on tags
