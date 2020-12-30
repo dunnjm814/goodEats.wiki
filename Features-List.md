@@ -1,41 +1,41 @@
-Features list
+ # Features list
 
-1. Hosting on Heroku
-   -Hosted on a live link that never sleeps
-2. New account creation, login, and guest/demo login
-   -Users can sign up, sign in, log out
-   -Users can use a demo login to try the site
-   -Users can't use certain features without logging in (bookshelves, reviews, likes, read status, or tag)
-3. Posting Reviews
-   -Reviews are ordered by number of likes
-   -Logged in users can write a review
-   -Logged in users can edit their reviews
-   -Users can view a list of reviews on each recipe 
-4. Likes
-   -Logged in users can like recipes
-   -Logged in users can like other user's reviews
-   -The like count is displayed for each recipe/review
-5. Dashboard
-   -Demo users can navigate through the site but changes made are not save
-   -Dashboard displays recently viewed recipes
-   -Dashboard displays top recipes 
-   -Dashboard displays recipes you want to cook and have cooked
-6. Cookbooks
-   -Cookbooks can be viewed by other users
-   -Users can create cookbooks of recipes found on the site
-   -Recipes can be removed from the users cookbooks
-7. Recipe Library 
-   -Users can browse the library for recipes
-8. Production README
-Brief explanation of what the app is and does
-How to start development environment
-Technologies used
-Link to live site
-Link to Wiki docs
-Discussion of two features that show off the team's technical abilities
-Discussion of both challenges faced and the way the team solved them
-Code snippets to highlight the best code
-9. Bonus - Search Recipes 
-   -Users can search for recipes based on keywords
-10. Bonus - Tags
-    -Users can organize the recipes in their cookbooks based on tags
+# 1. Hosting on Heroku
+   * Hosted on a live link that never sleeps
+# 2. New account creation, login, and guest/demo login
+   * Users can sign up, sign in, log out
+   * Users can use a demo login to try the site
+   * Users can't use certain features without logging in (bookshelves, reviews, likes, read status, or tag)
+# 3. Posting Reviews
+   * Reviews are ordered by number of likes
+   * Logged in users can write a review
+   * Logged in users can edit their reviews
+   * Users can view a list of reviews on each recipe 
+# 4. Likes
+   * Logged in users can like recipes
+   * Logged in users can like other user's reviews
+   * The like count is displayed for each recipe/review
+# 5. Dashboard
+   * Demo users can navigate through the site but changes made are not save
+   * Dashboard displays recently viewed recipes
+   * Dashboard displays top recipes 
+   * Dashboard displays recipes you want to cook and have cooked
+# 6. Cookbooks
+   * Cookbooks can be viewed by other users
+   * Users can create cookbooks of recipes found on the site
+   * Recipes can be removed from the users cookbooks
+# 7. Recipe Library 
+   * Users can browse the library for recipes
+# 8. Production README
+   * Brief explanation of what the app is and does
+   * How to start development environment
+   * Technologies used
+   * Link to live site
+   * Link to Wiki docs
+   * Discussion of two features that show off the team's technical abilities
+   * Discussion of both challenges faced and the way the team solved them
+   * Code snippets to highlight the best code
+# 9. Bonus - Search Recipes 
+   * Users can search for recipes based on keywords
+# 10. Bonus - Tags
+   * Users can organize the recipes in their cookbooks based on tags
