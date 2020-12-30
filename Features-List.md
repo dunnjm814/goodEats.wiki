@@ -20,13 +20,12 @@
    * Dashboard displays recently viewed recipes
    * Dashboard displays top recipes 
    * Dashboard displays recipes you want to cook and have cooked
+   * Recipe Library: Users can browse the library for recipes
 ### 6. Cookbooks
    * Cookbooks can be viewed by other users
    * Users can create cookbooks of recipes found on the site
    * Recipes can be removed from the users cookbooks
-### 7. Recipe Library 
-   * Users can browse the library for recipes
-### 8. Production README
+### 7. Production README
    * Brief explanation of what the app is and does
    * How to start development environment
    * Technologies used
@@ -35,7 +34,7 @@
    * Discussion of two features that show off the team's technical abilities
    * Discussion of both challenges faced and the way the team solved them
    * Code snippets to highlight the best code
-### 9. Bonus - Search Recipes 
+### 8. Bonus - Search Recipes 
    * Users can search for recipes based on keywords
-### 10. Bonus - Tags
+### 9. Bonus - Tags
    * Users can organize the recipes in their cookbooks based on tags
