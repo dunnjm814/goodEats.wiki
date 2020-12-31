@@ -55,7 +55,6 @@ As a first-time user who just wants to demo GoodEats, I want to be able to try o
    ...Questions and Acceptance Criteria
 
 2. Logout
-
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 
    ...Questions and Acceptance Criteria
