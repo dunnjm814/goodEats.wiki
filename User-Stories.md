@@ -3,19 +3,15 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
 Questions
 * Will the user enter a username or an email address to login?
-* User will login via email and password
+* User will login via username and password
 * What routes should we use for login?
 * User will login via /login route
 * Where should the user be redirected after login?
-* User will be redirected to the / homepage
-* Will we allow OAuth authentication via a third party?
-* Not yet -- maybe in a future story
+* User will be redirected to the / preferences
 * What happens if the user doesn't exist yet?
-* Display the message Invalid Login :( please try again.
+* Display the message "Invalid Login, please try again."
 * What happens if the user enters the wrong password?
-* Display the message Invalid Login :( please try again.
-* Should this story include allowing a user to reset their password?
-* Not yet -- maybe in a future story
+* Display the message "Invalid Login please try again."
 * Should logging in use session-based or use token-based authentication?
 * We will use token-based auth for now
 
@@ -33,12 +29,17 @@ Signup
 
 Questions
 * Will the user enter a username and an email address to signup?
+* The user will enter a username and email for signup.
 * Will we confirm their password during signup?
+* Yes the user will confirm their password.
 * What routes should we use for signup?
+* We will use the /sign-up route
 * Where should the user be redirected after signup?
-* Will we allow OAuth authentication via a third party?
+* The user will be redirected to the preferences page
 * What happens if the user with the username or email already exists?
+* The user will be prompted to try a different email and username.
 * What happens if the user enters the wrong password confirmation?
+* A message will be displayed that says "passwords do not match."
 
 Acceptance Criteria
 * Given that I'm a user who has not signed up yet and when I'm on the /signup route, then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
