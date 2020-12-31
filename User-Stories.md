@@ -52,32 +52,32 @@ Acceptance Criteria
 1. Demo User
 As a first-time user who just wants to demo GoodEats, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access GoodEats without having to go through the trouble of creating a new account.
 
-...Questions and Acceptance Criteria
+   ...Questions and Acceptance Criteria
 
 2. Logout
 
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 
-...Questions and Acceptance Criteria
+   ...Questions and Acceptance Criteria
 
 3. See the dashboard 
 As a logged-in user, I want to see all the dashboard that includes the users cookbooks, recently view recipes, and recipes that you want to cook and have cooked.
-...Questions and Acceptance Criteria
+   ...Questions and Acceptance Criteria
 
 4. Write a review
 As a logged-in user, I want to write reviews and see other reviews users have written
 
-...Questions and Acceptance Criteria
+   ...Questions and Acceptance Criteria
 
 5. Edit a review
 As a logged-in user, I want to be able to edit my own reviews that I have written
 
-...Questions and Acceptance Criteria
+   ...Questions and Acceptance Criteria
 
 6. Delete a review
 As a logged-in user, I want to be able to delete my own reviews, so that I can retract my thoughts from the rest of the users so none of the users in GoodEats can see it anymore, including myself.
 
-...Questions and Acceptance Criteria
+   ...Questions and Acceptance Criteria
 
 
 
