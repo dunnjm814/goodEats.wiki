@@ -3,10 +3,10 @@ A database schema for PostgresQL using Sequelize ORM
 ### Users
 |**Column name**|**data type**|**details**               |
 |---------------|-------------|--------------------------|
-|`id`             | integer     |not null, primary key   |
-|`userName`       |string       |not null, unique        |
-|`email`          |string       |not null, unique        |
-|`hashPass`       |string       |not null, unique        |
+|`id`           | integer     |not null, primary key     |
+|`userName`     |string       |not null, unique          |
+|`email`        |string       |not null, unique          |
+|`hashPass`     |string       |not null, unique          |
 
 ### Recipes
 |**Column name**|**data type**|**details**               |
@@ -24,6 +24,7 @@ A database schema for PostgresQL using Sequelize ORM
 |---------------|-------------|--------------------------|
 |`id`           | integer     |not null, primary key     |
 |`userId`       |integer      |references(User.id)       |
+|`name`         |string       |                          |
 
 ### CookBookRecipes
 |**Column name**|**data type**|**details**               |
@@ -37,7 +38,9 @@ A database schema for PostgresQL using Sequelize ORM
 |**Column name**|**data type**|**details**               |
 |---------------|-------------|--------------------------|
 |`id`           | integer     |not null, primary key     |
-|`userId`       |integer      |                          |
+|`userId`       |integer      |references(User.id)       |
+|`recipeId`     |integer      |references(Recipes.id)    |
+|`review`       |text         |                          |
 
 ### Likes
 |**Column name**|**data type**|**details**               |
