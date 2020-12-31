@@ -18,6 +18,7 @@ Questions
 * Not yet -- maybe in a future story
 * Should logging in use session-based or use token-based authentication?
 * We will use token-based auth for now
+
 Acceptance Criteria
 * Given that I'm a logged-out user and
 When I'm on the /login route, then there will be a login form with an email and password field and a "Login" button to submit the form.
@@ -31,27 +32,24 @@ Signup
 * As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access all features of the site.
 
 Questions
-Will the user enter a username and an email address to signup?
-Will we confirm their password during signup?
-What routes should we use for signup?
-Where should the user be redirected after signup?
-Will we allow OAuth authentication via a third party?
-What happens if the user with the username or email already exists?
-What happens if the user enters the wrong password confirmation?
+* Will the user enter a username and an email address to signup?
+* Will we confirm their password during signup?
+* What routes should we use for signup?
+* Where should the user be redirected after signup?
+* Will we allow OAuth authentication via a third party?
+* What happens if the user with the username or email already exists?
+* What happens if the user enters the wrong password confirmation?
 
 Acceptance Criteria
 * Given that I'm a user who has not signed up yet and when I'm on the /signup route, then there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
-* When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button, then at the top of the form, I will see a red message User with that email or username already exists.
-* When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
-* Then at the top of the form, I will see a red message Password must be at least 6 characters long.
-* When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
-* Then I will be redirected to the homepage at the / route.
-* Given that I am a user that just signed up
-* When I refresh the homepage at the / route
-* Then I will still be logged in
+* When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button, then at the top of the form, I will see a red message "User with that email or username already exists".
+* When I try to fill out the form with a password shorter than 8 characters, without an letter, without a number and press Enter or press the "Sign Up" button then at the top of the form, I will see a red message "Invalid password".
+* When I try to confirm my password, and the passwords do not match, I will see "Passwords do not match"
+* When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button, then I will be redirected to the preferences page at the /preferences route.
+* Given that I am a user that just signed up when I fill out my preferences I am redirected to the dashboard page at /dashboard 
 
 Demo User
-As a first-time user who just wants to demo Bluebird, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Bluebird without having to go through the trouble of creating a new account.
+As a first-time user who just wants to demo GoodEats, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access GoodEats without having to go through the trouble of creating a new account.
 
 ...Questions and Acceptance Criteria
 
@@ -60,47 +58,24 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 ...Questions and Acceptance Criteria
 
-See all the Chirps
-As a logged-in user, I want to see all the chirps that users have made in Bluebird as a list on the homepage, so that I can see what are on other users' minds.
+See the dashboard 
+As a logged-in user, I want to see all the dashboard that includes the users cookbooks, recently view recipes, and recipes that you want to cook and have cooked.
+...Questions and Acceptance Criteria
+
+Write a review
+As a logged-in user, I want to write reviews and see other reviews users have written
 
 ...Questions and Acceptance Criteria
 
-Create a Chirp
-As a logged-in user, I want to create a chirp via a form at the top of the homepage, so that I can tell others my current thoughts.
+Edit a review
+As a logged-in user, I want to be able to edit my own reviews that I have written
 
 ...Questions and Acceptance Criteria
 
-Edit a Chirp
-As a logged-in user, I want to be able to edit my own chirp that I created and show others that I edited it, so that I can better convey my thoughts and let others know that my thoughts may have changed.
-
-As a logged-in user, I want to see if chirps that other users made have been edited, so that I can see if there was a difference in their original chirp.
+Delete a review
+As a logged-in user, I want to be able to delete my own reviews, so that I can retract my thoughts from the rest of the users so none of the users in GoodEats can see it anymore, including myself.
 
 ...Questions and Acceptance Criteria
 
-Delete a Chirp
-As a logged-in user, I want to be able to delete my own chirp, so that I can retract my thoughts from the rest of the users so none of the users in Bluebird can see it anymore, including myself.
 
-...Questions and Acceptance Criteria
-
-Like a Chirp
-As a logged-in user, I want to be able to like a chirp, so that I can convey my appreciation for a chirp to all other users.
-
-...Questions and Acceptance Criteria
-
-Unlike a Chirp
-As a logged-in user, I want to be able to unlike a chirp, so that I can retract my appreciation for a chirp to all the other users.
-
-...Questions and Acceptance Criteria
-
-See number of likes for a Chirp
-As a logged-in user, I want to be able to see the number of likes for a single chirp, so that I can see how many other users liked this chirp.
-
-...Questions and Acceptance Criteria
-
-User Profile Page
-As a logged-in user, I want to be able to see all the chirps that I created, so that I can browse through all my thoughts I shared with the other users on Bluebird.
-
-As a logged-in user, I want to be able to see all the chirps for a single user other than myself, so that I can browse through all the thoughts for the user that I'm interested in knowing more about at the moment.
-
-...Questions and Acceptance Criteria
 
