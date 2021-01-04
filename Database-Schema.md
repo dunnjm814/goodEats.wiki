@@ -13,6 +13,7 @@ A database schema for PostgresQL using Sequelize ORM
 |---------------|-------------|--------------------------|
 |`id`           | integer     |not null, primary key     |
 |`title`        |string       |not null                  |
+|`foodImg`      |string       |                          |
 |`description`  |text         |not null                  |                          
 |`prep`         |text         |                          |
 |`cookSteps`    |text         |not null                  |
