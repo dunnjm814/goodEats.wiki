@@ -10,7 +10,7 @@
    * Reviews are ordered by number of likes
    * Logged in users can write a review
    * Logged in users can edit their reviews
-   * Users can view a list of reviews on each recipe 
+   * Users can view a list of reviews on each recipe
 ### 4. Likes (TODO: replace with cooked status)
    * Logged in users can like recipes
    * Logged in users can like other user's reviews
@@ -18,14 +18,14 @@
 ### 5. Dashboard
    * Demo users can navigate through the site but changes made are not save
    * Dashboard displays recently viewed recipes
-   * Dashboard displays top recipes 
+   * Dashboard displays top recipes
    * Dashboard displays recipes you want to cook and have cooked
    * Recipe Library: Users can browse the library for recipes
 ### 6. Cookbooks
    * Cookbooks can be viewed by other users
    * Users can create cookbooks of recipes found on the site
    * Recipes can be removed from the users cookbooks
-### 7. Bonus - Search Recipes 
+### 7. Bonus - Search Recipes
    * Users can search for recipes based on keywords
 ### 8. Bonus - Tags
    * Users can organize the recipes in their cookbooks based on tags
