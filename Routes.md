@@ -3,14 +3,15 @@
     1. Home Page
         /home
     2. Dashboard
-        /dashboard
+        /dashboard/:userid
     3. Recipe Library
         /recipe-library
     4. Cookbook page
         /user/cookbooks/:cookbookid
     5. Recipe
         /recipe/:title
-<!-- ask about /:tile or /:recipeid for this template and for writing a review api route -->
+    6. Preferences
+<!-- ask about /:tile or /:recipeid for this template and for writing a review api route, ask about preferences and wether our not we need database schema and or what the preferences page should look like -->
 
 # Form Routes
 
@@ -20,6 +21,7 @@
         /login
     3. Review Form
         lives on the recipe page
+<!-- preferences as a form? search as a form? ask JM -->
 
 # API Routes
 
