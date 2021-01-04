@@ -7,7 +7,10 @@
     3. Recipe Library
         /recipe-library
     4. Cookbook page
+        /user/cookbooks/:cookbookid
     5. Recipe
+        /recipe/:title
+<!-- ask about /:tile or /:recipeid for this template and for writing a review api route -->
 
 # Form Routes
 
@@ -25,4 +28,4 @@
         /api/cookbooks/:cookbookid/recipies/:recipiesid/
     2. Write a review (writting a new review)
         post request
-        /api/recipes/:recipesid/reviews
+        /api/recipes/:title

@@ -47,7 +47,7 @@ Acceptance Criteria
 * When I try to fill out the form with a password shorter than 8 characters, without an letter, without a number and press Enter or press the "Sign Up" button then at the top of the form, I will see a red message "Invalid password".
 * When I try to confirm my password, and the passwords do not match, I will see "Passwords do not match"
 * When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button, then I will be redirected to the preferences page at the /preferences route.
-* Given that I am a user that just signed up when I fill out my preferences I am redirected to the dashboard page at /dashboard 
+* Given that I am a user that just signed up when I fill out my preferences I am redirected to the dashboard page at /dashboard/:userid
 
 
 1. Demo User
@@ -60,7 +60,7 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
    ...Questions and Acceptance Criteria
 
-3. See the dashboard 
+3. See the dashboard
 As a logged-in user, I want to see all the dashboard that includes the users cookbooks, recently view recipes, and recipes that you want to cook and have cooked.
    ...Questions and Acceptance Criteria
 
@@ -78,6 +78,3 @@ As a logged-in user, I want to be able to edit my own reviews that I have writte
 As a logged-in user, I want to be able to delete my own reviews, so that I can retract my thoughts from the rest of the users so none of the users in GoodEats can see it anymore, including myself.
 
    ...Questions and Acceptance Criteria
-
-
-
