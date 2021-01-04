@@ -9,9 +9,9 @@
     4. Cookbook page
         /user/cookbooks/:cookbookid
     5. Recipe
-        /recipe/:title
-    6. Preferences
-<!-- ask about /:tile or /:recipeid for this template and for writing a review api route, ask about preferences and wether our not we need database schema and or what the preferences page should look like -->
+        /recipe/:id
+
+<!--  preferences as a bonus -->
 
 # Form Routes
 
@@ -21,7 +21,7 @@
         /login
     3. Review Form
         lives on the recipe page
-<!-- preferences as a form? search as a form? ask JM -->
+<!-- search is a form but lives in the nav bar, can be redirected to a search page -->
 
 # API Routes
 
@@ -30,4 +30,4 @@
         /api/cookbooks/:cookbookid/recipies/:recipiesid/
     2. Write a review (writting a new review)
         post request
-        /api/recipes/:title
+        /api/recipes/:id

@@ -53,28 +53,59 @@ Acceptance Criteria
 # Demo User
 As a first-time user who just wants to demo GoodEats, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access GoodEats without having to go through the trouble of creating a new account.
 
-   ...Questions and Acceptance Criteria
+Questions
+* Will the demo user need to enter any information to use the site?
+   * The demo user will not to to enter any information to preview the site.
+* What will be available to the demo user when testing the site?
+   * All functionality will be available to the demo user to use, but none of those actions will be saved to the database.
+* How many times can I be a demo user?
+   * There is no limit to the number of times a user can be a demo user
 
-2. Logout
+Acceptance Criteria
+* Given that I am a demo user, after I click the demo user button, all functionality on the site will be avaible to test
+* Given that I am a demo user and I try to submit a review, it will not be saved to the database
+* Given that I am a demo user, cookbooks I create will not be saved
+
+# Logout
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 
-   ...Questions and Acceptance Criteria
+Questions
+* Given that I am a logged in user, will I be asked that I want to logout when I click the logout button?
+   * The user will be asked if they want to logout when clicking the logout button to ensure that they did not hit the button by accident.
+* When I log out, will my information still be visible to other users on the same device?
+   * The information that belongs to the user will not be visible to anyone when the user logs out.
+* Where is the logout button located?
+   * The logout button lives on the navigation bar across all pages
 
-3. See the dashboard
-As a logged-in user, I want to see all the dashboard that includes the users cookbooks, recently view recipes, and recipes that you want to cook and have cooked.
-   ...Questions and Acceptance Criteria
+Acceptance Criteria
+* As a logged in user, I can click the logout button, which will ask if I want to logout.
+* When a logged in user is sure they want to logout and clicks the logout button a second time, they will be logged out from the site, hiding all of their information, and must log back in to their account to continue using the site.
 
-4. Write a review
+# Dashboard
+As a logged-in user, I want to see the dashboard, which includes the users cookbooks, recently viewed recipes, and recipes that you want to cook and have cooked.
+
+Questions
+* When will I be able to see my dashboard?
+   * Only users who signup and are logged in will have access to their dashboard.
+* What will be displayed on the dashboard?
+   * The cookbooks the user has created, recently viewed recipes, the recipes the user has cooked, and the recipes the user wants to cook.
+* Where can I go from my dashboard?
+   * The user can access the entire site using the navbar on the dashboard
+* How can I access my dashbaord?
+   * The user's dashboard will be accessable from the navbar for the users that are logged in.
+Acceptance Criteria
+
+# Write a review
 As a logged-in user, I want to write reviews and see other reviews users have written
 
    ...Questions and Acceptance Criteria
 
-5. Edit a review
+# Edit a review
 As a logged-in user, I want to be able to edit my own reviews that I have written
 
    ...Questions and Acceptance Criteria
 
-6. Delete a review
+# Delete a review
 As a logged-in user, I want to be able to delete my own reviews, so that I can retract my thoughts from the rest of the users so none of the users in GoodEats can see it anymore, including myself.
 
    ...Questions and Acceptance Criteria
