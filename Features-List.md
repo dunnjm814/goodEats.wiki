@@ -11,6 +11,7 @@
    * Logged in users can write a review
    * Logged in users can edit their reviews
    * Users can view a list of reviews on each recipe
+   * User must give a rating when submitting a review
 ### 4. Likes (TODO: replace with cooked status)
    * Logged in users can like recipes
    * Logged in users can like other user's reviews

@@ -13,9 +13,11 @@ A database schema for PostgresQL using Sequelize ORM
 |---------------|-------------|--------------------------|
 |`id`           | integer     |not null, primary key     |
 |`title`        |string       |not null                  |
-|`description`  |text         |                          |
+|`foodImg`      |string       |                          |
+|`description`  |text         |not null                  |                          
 |`prep`         |text         |                          |
-|`type`         |integer      |    ??                    |
+|`cookSteps`    |text         |not null                  |
+|`type`         |integer      |                          |
 |`recipeType`   |string       | not null                 |
 |`dietType`     |string       | not null                 |
 
