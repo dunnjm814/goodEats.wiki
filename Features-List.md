@@ -12,7 +12,7 @@
    * Logged in users can edit their reviews
    * Users can view a list of reviews on each recipe
    * User must give a rating when submitting a review
-### 4. Cooked Status (TODO: replace with cooked status)
+### 4. Cooked Status 
    * Logged in users can mark the recipes they have saved as cooked or not cooked tag
    * The cooked or not cooked tag will be desplayed by each recipe inside of the users cookbook
 ### 5. Dashboard
