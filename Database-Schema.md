@@ -17,7 +17,6 @@ A database schema for PostgresQL using Sequelize ORM
 |`description`  |text         |not null                  |                          
 |`prep`         |text         |                          |
 |`cookSteps`    |text         |not null                  |
-|`type`         |integer      |                          |
 |`recipeType`   |string       | not null                 |
 |`dietType`     |string       | not null                 |
 
@@ -42,7 +41,7 @@ A database schema for PostgresQL using Sequelize ORM
 |`id`           | integer     |not null, primary key     |
 |`userId`       |integer      |references(User.id)       |
 |`recipeId`     |integer      |references(Recipes.id)    |
-|`review`       |text         |                          |
+|`revContent`   |text         |                          |
 
 ### Likes
 |**Column name**|**data type**|**details**               |
