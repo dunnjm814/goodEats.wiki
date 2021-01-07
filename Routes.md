@@ -31,3 +31,8 @@
     2. Write a review (writting a new review)
         post request
         /api/recipes/:id
+    3. Add recipe to cookbook
+       post request
+       /api/cookbook/:cookbookdid/recipes/:recipeid
+
+
