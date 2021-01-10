@@ -1,27 +1,23 @@
 # Template Routes
 
     1. Home Page
-        /home
+        /splash
     2. Dashboard
         /dashboard/:userid
-    3. Recipe Library
-        /recipe-library
-    4. Cookbook page
+    3. Cookbook page
         /user/cookbooks/:cookbookid
-    5. Recipe
+    4. Recipe
         /recipe/:id
-
-<!--  preferences as a bonus -->
 
 # Form Routes
 
     1. User Signup
-        /signup
+        /users/signup
     2. User Login
-        /login
+        /users/login
     3. Review Form
         lives on the recipe page
-<!-- search is a form but lives in the nav bar, can be redirected to a search page -->
+
 
 # API Routes
 
