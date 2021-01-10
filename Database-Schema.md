@@ -42,9 +42,3 @@ A database schema for PostgresQL using Sequelize ORM
 |`userId`       |integer      |references(User.id)       |
 |`recipeId`     |integer      |references(Recipes.id)    |
 |`revContent`   |text         |                          |
-
-### Likes
-|**Column name**|**data type**|**details**               |
-|---------------|-------------|--------------------------|
-|`id`           | integer     |not null, primary key     |
-
